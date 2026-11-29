@@ -152,3 +152,5 @@ SMB         dc1.ping.htb    445    dc1              [+] ping.htb\c.roberts:Assum
 [-] SpnegoError (4294967295): Major (851968): Unspecified GSS failure.  Minor code may provide more information, Minor (2529638919): Server not found in Kerberos database, Context: Processing security token  
 
  netexec smb DC1.ping.htb -u c.roberts -p AssumedBreach123 -k --shares
+
+ 
