@@ -129,3 +129,26 @@ CLOCK: time stepped by 28799.911137
 LDAP        dc1.ping.htb    389    DC1              [*] None (name:DC1) (domain:ping.htb) (signing:None) (channel binding:Never) (NTLM:False)                                                                                                   
 LDAP        dc1.ping.htb    389    DC1              [+] ping.htb\c.roberts:AssumedBreach123 pu
 
+┌──(ajp㉿kali)-[~/Downloads]
+└─$ netexec smb dc1.ping.htb -u c.roberts -p AssumedBreach123
+SMB         10.129.245.56   445    dc1              [*]  x64 (name:dc1) (domain:ping.htb) (signing:True) (SMBv1:None) (NTLM:False)
+SMB         10.129.245.56   445    dc1              [-] ping.htb\c.roberts:AssumedBreach123 STATUS_NOT_SUPPORTED 
+                                                                                                                        
+┌──(ajp㉿kali)-[~/Downloads]
+└─$ netexec smb dc1.ping.htb -u c.roberts -p AssumedBreach123 -k
+SMB         dc1.ping.htb    445    dc1              [*]  x64 (name:dc1) (domain:ping.htb) (signing:True) (SMBv1:None) (NTLM:False)                                                                                                              
+SMB         dc1.ping.htb    445    dc1              [+] ping.htb\c.roberts:AssumedBreach123 
+                                                                        v
+
+└─$ KRB5CCNAME=c.roberts.ccache evil-winrm-py -i dc1.ping.htb -k
+          _ _            _                             
+  _____ _(_| |_____ __ _(_)_ _  _ _ _ __ ___ _ __ _  _ 
+ / -_\ V | | |___\ V  V | | ' \| '_| '  |___| '_ | || |
+ \___|\_/|_|_|    \_/\_/|_|_||_|_| |_|_|_|  | .__/\_, |
+                                            |_|   |__/  v1.7.0
+
+[*] Connecting to 'dc1.ping.htb:5985' as 'c.roberts@PING.HTB'
+[-] Processing security token
+[-] SpnegoError (4294967295): Major (851968): Unspecified GSS failure.  Minor code may provide more information, Minor (2529638919): Server not found in Kerberos database, Context: Processing security token  
+
+ netexec smb DC1.ping.htb -u c.roberts -p AssumedBreach123 -k --shares
