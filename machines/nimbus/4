@@ -1,0 +1,1 @@
+# Nmap 7.991 scan initiated Mon Nov 30 13:20:39 2026 as: /usr/lib/nmap/nmap -sC -sC --reason -o4 ./nmap/nimbus 10.129.245.218
