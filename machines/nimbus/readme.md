@@ -27,3 +27,13 @@ Content-Length: 1922
 Connection: keep-alive
 
 http://10.10.14.214:8002
+
+─$ nc -lvnp 8002
+listening on [any] 8002 ...
+connect to [10.10.14.214] from (UNKNOWN) [10.129.245.218] 59904
+GET /test.yaml HTTP/1.1
+Host: 10.10.14.214:8002
+User-Agent: python-requests/2.34.2
+Accept-Encoding: gzip, deflate
+Accept: */*
+Connection: keep-alive
