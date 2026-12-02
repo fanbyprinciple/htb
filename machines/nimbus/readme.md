@@ -1,39 +1,20 @@
-sudo nmap -sC -sC --reason -o4 ./nmap/nimbus 10.129.245.218
+ajp㉿kali)-[~/codeplay/htb/machines/nimbus]
+└─$ sudo nmap -sC -sC --reason -o4 ./nmap/nimbus 10.129.24
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-11-30 13:
+Unable to split netmask from target expression: "./nmap/ni
+Stats: 0:02:55 elapsed; 0 hosts completed (1 up), 1 underg
+SYN Stealth Scan Timing: About 51.71% done; ETC: 13:26 (0:
+Stats: 0:08:22 elapsed; 0 hosts completed (1 up), 1 underg
+SYN Stealth Scan Timing: About 83.17% done; ETC: 13:29 (0:
+Nmap scan report for 10.129.245.218
+Host is up, received echo-reply ttl 63 (0.39s latency).
+Not shown: 998 closed tcp ports (reset)
+PORT   STATE SERVICE REASON
+22/tcp open  ssh     syn-ack ttl 63
+| ssh-hostkey: 
+|   256 eb:ab:8f:be:99:02:0b:3e:c4:1c:83:b2:66:2f:17:13 (E
+|_  256 c1:69:ab:84:f3:88:8b:b3:8a:ae:e2:28:35:54:35:0b (E
+80/tcp open  http    syn-ack ttl 63
+|_http-title: Did not follow redirect to http://nimbus.htb
 
-
-curl -I aws.nimbus.htb
-
-curl -I nimbus.htb
-
-┌──(ajp㉿kali)-[~/codeplay/htb/machines/nimbus]
-└─$ curl -I aws.nimbus.htb
-
-HTTP/1.1 403 FORBIDDEN
-Server: nginx/1.24.0 (Ubuntu)
-Date: Mon, 30 Nov 2026 18:24:13 GMT
-Content-Type: text/xml; charset=utf-8
-Content-Length: 305
-Connection: keep-alive
-
-                                                                                                                        
-┌──(ajp㉿kali)-[~/codeplay/htb/machines/nimbus]
-└─$ curl -I nimbus.htb 
-
-HTTP/1.1 200 OK
-Server: nginx/1.24.0 (Ubuntu)
-Date: Mon, 30 Nov 2026 18:24:19 GMT
-Content-Type: text/html; charset=utf-8
-Content-Length: 1922
-Connection: keep-alive
-
-http://10.10.14.214:8002
-
-─$ nc -lvnp 8002
-listening on [any] 8002 ...
-connect to [10.10.14.214] from (UNKNOWN) [10.129.245.218] 59904
-GET /test.yaml HTTP/1.1
-Host: 10.10.14.214:8002
-User-Agent: python-requests/2.34.2
-Accept-Encoding: gzip, deflate
-Accept: */*
-Connection: keep-alive
+Nmap done: 1 IP address (1 host up) scanned in 634.79 seco
