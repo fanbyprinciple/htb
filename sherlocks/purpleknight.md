@@ -1,1 +1,12 @@
-https://htb-content-prod-private-storage.s3.eu-central-1.amazonaws.com/sherlocks/writeup/a2dc4659-cb46-4ce2-96a0-aeceaf90728a-1790669568.pdf?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA47CRVXI3GZ5T5FNV%2F20261204%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T180900Z&X-Amz-SignedHeaders=host&X-Amz-Expires=3600&X-Amz-Signature=cd1474b0d92a9badef1b542dcb2cb3fdb089708bfe874ffa89b0e4a5b7bf9f9f
+You are a security engineer tasked with scanning and remediating key vulnerabilities in Forela's Active Directory domain using Semperis Purple Knight.
+
+To solve this Sherlock follow the below steps:
+
+    Spawn the VM and wait for everything to fully startup (approx 3 mins)
+    Connect to the IP address using RDP and the credentials provided
+    From the Desktop, right-click and run Purple Knight as Administrator. When prompted enter the password H4ck_The_Blue_!
+    Perform a full scan of the forela.local Active Directory Forest (approx 2 mins)
+    When you remediate the finding listed in a task, the corresponding flag will appear on the desktop. This can sometimes take up to a minute to show.
+    When complete you can optionally rescan the environment to see the improvement in score. Remember to relaunch PurpleKnight as Administrator to ensure you have full access.
+
+NB. While the objective of the Sherlock is to get as clean a Purple Knight report as possible, as objects in the Active Directory age, it is possible that new findings that are not listed in the tasks will appear in the report. You can also attempt to remediate these and rescan the environment should you wish.
