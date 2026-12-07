@@ -33,3 +33,6 @@
 4. BloodHound as alex.o → SUPPORT-IT group has **ForceChangePassword** over jake.h → `bloodyAD` reset jake.h.
 5. ADCS ESC1: inject rogue ghost template (EmployeeAuthTemplate) + OID → `certipy req` Administrator SAN → PKINIT → NT hash → `impacket-psexec` PtH → SYSTEM.
 6. Flags: root.txt (Admin desktop), user.txt (noah.b profile).
+
+
+nxc smb 10.129.6.211 -u 'anderson.w' -p 'R3dT3am@Acc3ss#01'
