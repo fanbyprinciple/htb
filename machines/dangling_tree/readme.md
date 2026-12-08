@@ -36,3 +36,5 @@
 
 
 nxc smb 10.129.6.211 -u 'anderson.w' -p 'R3dT3am@Acc3ss#01'
+
+xfreerdp /v:10.129.6.211 /u:anderson.w /p:'R3dT3am@Acc3ss#01' /cert:ignore
