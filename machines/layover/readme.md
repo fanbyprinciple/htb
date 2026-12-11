@@ -26,3 +26,4 @@ HOP RTT       ADDRESS
 2   178.81 ms layover.htb (10.129.247.82)
 
 
+xfreerdp /v:<TARGET_IP> /u:<USERNAME> /p:'<PASSWORD>' /cert:ignore
