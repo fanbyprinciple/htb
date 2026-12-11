@@ -6,6 +6,7 @@ _| _| \__,_| \__| _\_\   \__| _| _| \___|   _.__/ \___/  _\_\
 
 
 Things to do to a box
+learn by doing
 
 1. do the nmap scan
 `nmap -F 10.129.75.201`
