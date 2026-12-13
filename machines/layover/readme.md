@@ -43,6 +43,8 @@ Contractor2026!
 
 xfreerdp /v:10.129.211.233 /u:contractor /p:'***' /cert:ignore /dynamic-resolution
 
+ xfreerdp /v:10.129.247.82 /u:contractor /p:'Contractor2026!' /cert:ignore /drive:share,$(pwd) /clipboard
+
 iw dev
 phy#3
 	Interface wlan3
