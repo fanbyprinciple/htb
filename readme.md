@@ -5,6 +5,11 @@
 _| _| \__,_| \__| _\_\   \__| _| _| \___|   _.__/ \___/  _\_\
 
 
+## Learning log — newest entry on top (auto-posted to X by the post-commit hook, once per entry)
+
+## Day 19 — qemu for cross-arch pwn
+Today I learnt to use qemu to run x86-64 binaries on my aarch64 Kali, and used it to solve a TryHackMe pwn box (pwn101) — a gets() buffer overflow that lands a shell via system("/bin/sh"). #TryHackMe #pwn #qemu
+
 Things to do to a box
 learn by doing
 
