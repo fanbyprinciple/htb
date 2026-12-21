@@ -5,10 +5,7 @@
 _| _| \__,_| \__| _\_\   \__| _| _| \___|   _.__/ \___/  _\_\
 
 
-## Learning log — newest entry on top (auto-posted to X by the post-commit hook, once per entry)
 
-## Day 19 — qemu for cross-arch pwn
-Today I learnt to use qemu to run x86-64 binaries on my aarch64 Kali, and used it to solve a TryHackMe pwn box (pwn101) — a gets() buffer overflow that lands a shell via system("/bin/sh"). #TryHackMe #pwn #qemu
 
 Things to do to a box
 learn by doing
@@ -60,7 +57,13 @@ we can also autocalibrate
 
 for email we can try user@domain_name to try and brute force.
 
+## Learning log — newest entry on top (auto-posted to X by the post-commit hook, once per entry)
 
+## Day 19 — qemu for cross-arch pwn
+Today I learnt to use qemu to run x86-64 binaries on my aarch64 Kali, and used it to solve a TryHackMe pwn box (pwn101) — a gets() buffer overflow that lands a shell via system("/bin/sh"). #TryHackMe #pwn #qemu
+
+## Day 20 — Trying to learn pwn
+pwn challenges are pretty tough, although I started with pwn101, it still took some time for me to understand the stack structure #TryHackMe #pwn #overflow
 
 
 
