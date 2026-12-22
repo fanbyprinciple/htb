@@ -65,5 +65,6 @@ Today I learnt to use qemu to run x86-64 binaries on my aarch64 Kali, and used i
 ## Day 20 — Trying to learn pwn
 pwn challenges are pretty tough, although I started with pwn101, it still took some time for me to understand the stack structure #TryHackMe #pwn #overflow
 
-
+## Day 21 - pwn102 THM 
+This box was an incremental update over pwn101 with making user feed particular values in stack rather than entering anything. Also a gentle reminder, pwntools providese p32() function to save yourself from little endian hell!
 
