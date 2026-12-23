@@ -68,3 +68,5 @@ pwn challenges are pretty tough, although I started with pwn101, it still took s
 ## Day 21 - pwn102 THM 
 This box was an incremental update over pwn101 with making user feed particular values in stack rather than entering anything. Also a gentle reminder, pwntools providese p32() function to save yourself from little endian hell!
 
+## Day 22 — Intro to Binary Exploitation
+Started CryptoCat's Intro to Binary Exploitation (Pwn) playlist — video 0: Intro/Basics/Setup for buffer overflows. Setting up gdb + pwndbg on my aarch64 Kali to follow along. https://youtu.be/wa3sMSdLyHw #pwn #pwndbg
