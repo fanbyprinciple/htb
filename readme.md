@@ -70,3 +70,7 @@ This box was an incremental update over pwn101 with making user feed particular 
 
 ## Day 22 — Intro to Binary Exploitation
 Started CryptoCat's Intro to Binary Exploitation (Pwn) playlist — video 0: Intro/Basics/Setup for buffer overflows. Setting up gdb + pwndbg on my aarch64 Kali to follow along. https://youtu.be/wa3sMSdLyHw #pwn #pwndbg
+
+## Day 23 — Cpnfused between cryptocat and livefoverflow
+one seems technically sound while the other starts from first principles. Incredibly lucky to have these people to rely on instead of books like HTAOE
+
