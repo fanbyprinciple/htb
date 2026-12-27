@@ -74,3 +74,6 @@ Started CryptoCat's Intro to Binary Exploitation (Pwn) playlist — video 0: Int
 ## Day 23 — Cpnfused between cryptocat and livefoverflow
 one seems technically sound while the other starts from first principles. Incredibly lucky to have these people to rely on instead of books like HTAOE
 
+## Day 24 - Did pwnd labs
+I need to get into cloud adn pwndlabs has been a blessing, really easy to understand tutorials!
+
